@@ -1,5 +1,6 @@
-remote_theme: pages-themes/hacker@v0.2.0
-plugins:
-- jekyll-remote-theme
+#remote_theme: pages-themes/hacker@v0.2.0
+#plugins:
+#- jekyll-remote-theme
+theme: jekyll-theme-minimal
 logo: https://bioboot.github.io/bimm143_W25/assets/img/logo.png
 title: Bioinformatics class
